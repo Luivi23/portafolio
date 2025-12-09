@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Portafolio | Luis Rivera</title>
+<meta name="description" content="Portafolio profesional de Luis Rivera, programador y estudiante de Ingeniería en Sistemas." />
+<meta name="keywords" content="portafolio, programador, sistemas, redes, c#, html, css, proyectos" />
+<meta name="author" content="Luis Rivera" />
+
+<style>
+/* ===== RESET Y GENERAL ===== */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial, sans-serif; background:#f4f6fa; color:#222; display:flex; scroll-behavior:smooth; overflow-y: scroll; scroll-snap-type: y mandatory; }
+img { max-width:100%; }
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  width:260px; background:#0a1a4a; color:white; height:100vh; position:fixed;
+  display:flex; flex-direction:column; justify-content:space-between; padding:20px;
+}
+.sidebar-foto { width:120px; height:120px; border-radius:50%; object-fit:cover; border:3px solid white; }
+.sidebar-nombre { text-align:center; margin:10px 0; font-weight:bold; font-size:1.2rem; }
+.sidebar-nav ul { list-style:none; margin-top:20px; }
+.sidebar-nav li { margin:10px 0; }
+.sidebar-nav a { display:block; padding:10px; color:white; text-decoration:none; font-weight:bold; border-radius:8px; }
+.sidebar-nav a:hover { background:#16337a; }
+.sidebar-bottom { display:flex; justify-content:space-between; }
+.btn-translate, .btn-menu {
+  background:white; color:#0a1a4a; border:none; padding:8px 14px; border-radius:6px; cursor:pointer; font-weight:bold;
+}
+
+/* ===== MAIN CONTENT ===== */
+.main-content { margin-left:260px; padding:30px; width:100%; }
+.seccion { min-height:100vh; padding:60px 40px; display:flex; flex-direction:column; justify-content:center; scroll-snap-align: start; }
+
+/* ===== TITULOS ===== */
+h2 { font-size:32px; color:#0a1a4a; margin-bottom:20px; }
+
+/* ===== INTRO ===== */
+.intro { display:flex; align-items:center; gap:40px; }
+.intro-texto h2 { font-size:36px; }
+.resaltado { color:#1a4fff; font-weight:bold; }
+.btn.primary {
+  background:#1a4fff; color:white; padding:12px 20px; text-decoration:none; border-radius:8px; display:inline-block; margin-top:10px;
+}
+
+/* ===== SOBRE MI ===== */
+#sobre-mi .btn.primary { margin-top:15px; }
+
+/* ===== PROYECTOS (uno debajo del otro) ===== */
+.proyecto-card {
+  display:flex; gap:25px; align-items:flex-start;
+  background:white; border-radius:20px; padding:20px; box-shadow:0 6px 18px rgba(0,0,0,0.15);
+  margin-bottom:30px;
+}
+.proyecto-card img { width:260px; height:220px; object-fit:cover; border-radius:14px; }
+.proyecto-texto h3 { font-size:1.4rem; color:#1a4fff; margin-bottom:10px; }
+.proyecto-texto p { font-size:1rem; color:#333; margin-bottom:6px; }
+
+/* ===== MARCA PERSONAL ===== */
+.marca-card { background:rgba(26,79,255,0.08); border:2px solid #1a4fff50; padding:30px; border-radius:20px; display:flex; gap:30px; }
+.marca-card img { width:260px; border-radius:20px; }
+
+/* ===== REDES SOCIALES ===== */
+#redes .btn {
+  background:#1a4fff; color:white; padding:10px 18px; border-radius:8px; font-weight:700; text-decoration:none; margin-right:10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+#redes .btn:hover { transform:translateY(-3px); box-shadow:0 4px 15px rgba(26,79,255,0.3); }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width:980px) { .main-content { margin-left:70px; padding:20px; } }
+@media (max-width:720px) {
+  .intro { flex-direction:column; }
+  .proyecto-card { flex-direction:column; align-items:center; text-align:center; }
+  .proyecto-card img { width:90%; height:auto; }
+}
+</style>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="sidebar-top">
+    <img src="mifoto.jpeg" class="sidebar-foto" />
+    <h1 class="sidebar-nombre">Luis Rivera</h1>
+  </div>
+  <nav class="sidebar-nav">
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#marca-personal">Marca personal</a></li>
+      <li><a href="#intereses">Intereses</a></li>
+      <li><a href="#redes">Redes Sociales</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+  <div class="sidebar-bottom">
+    <button class="btn-translate">EN</button>
+    <button class="btn-menu">☰</button>
+  </div>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+<!-- INICIO -->
+<section id="inicio" class="seccion">
+  <div class="intro">
+    <div class="intro-texto">
+      <h2>Hola, soy <span class="resaltado">Luis Roberto Rivera</span></h2>
+      <p>Programador, estudiante de Ingeniería en Sistemas y apasionado por la tecnología y las redes.</p>
+      <a href="#contacto" class="btn primary">Contáctame</a>
+    </div>
+    <div class="intro-imagen">
+      <img src="mifoto.jpeg" alt="Foto profesional" />
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE MI -->
+<section id="sobre-mi" class="seccion">
+  <h2>Sobre mí</h2>
+  <p>Soy un desarrollador con experiencia en C#, ASP.NET, SQL, HTML, CSS, GitHub y redes con Cisco Packet Tracer. Me gusta resolver problemas reales, aprender rápido y trabajar con disciplina.</p>
+  <a href="luis roberto rivera guevara.pdf" download class="btn primary">Descargar CV</a>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos" class="seccion">
+  <h2>Mis Proyectos</h2>
+
+  <div class="proyecto-card">
+    <img src="proyecto_block_notas/portada.jpeg" alt="Proyecto 1" />
+    <div class="proyecto-texto">
+      <h3>Sistema de Inventario</h3>
+      <p><strong>Objetivo:</strong> Controlar productos y facturas.</p>
+      <p><strong>Tecnologías:</strong> C#, SQL, Windows Forms</p>
+    </div>
+  </div>
+
+  <div class="proyecto-card">
+    <img src="rodriguezdp.png" alt="Proyecto 2" />
+    <div class="proyecto-texto">
+      <h3>Menú de Registro de Pedidos</h3>
+      <p><strong>Campos:</strong> id cliente, material, proveedor, cantidad, precio.</p>
+      <p><strong>Tecnologías:</strong> C#, SQL</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- MARCA PERSONAL -->
+<section id="marca-personal" class="seccion">
+  <h2>Marca Personal</h2>
+  <div class="marca-card">
+    <div class="card-left"><img src="mi marca personal.jfif" alt="Marca personal" /></div>
+    <div class="card-right">
+      <h3>Mi identidad profesional</h3>
+      <p>Profesional disciplinado, responsable y orientado a resolver problemas reales.</p>
+      <p>Valores: Innovación, mejora constante y calidad.</p>
+    </div>
+  </div>
+</section>
+
+<!-- INTERESES -->
+<section id="intereses" class="seccion">
+  <h2>Intereses</h2>
+  <ul>
+    <li>Programación en C y C#</li>
+    <li>Desarrollo web</li>
+    <li>Redes Cisco Packet Tracer</li>
+    <li>Investigación tecnológica</li>
+    <li>Fútbol</li>
+  </ul>
+</section>
+
+<!-- REDES SOCIALES -->
+<section id="redes" class="seccion">
+  <h2>Redes Sociales</h2>
+  <div style="display:flex; gap:20px; margin-top:20px;">
+    <a href="https://www.linkedin.com/in/luis-roberto-rivera-guevara-621607383/" target="_blank" class="btn">LinkedIn</a>
+    <a href="https://github.com/Luivi23" target="_blank" class="btn">GitHub</a>
+   
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="seccion">
+  <h2>Contacto</h2>
+  <form class="contact-form">
+    <input type="text" placeholder="Tu nombre" required />
+    <input type="email" placeholder="Tu correo" required />
+    <textarea rows="5" placeholder="Tu mensaje"></textarea>
+    <button class="btn primary">Enviar</button>
+  </form>
+</section>
+
+</main>
+</body>
+</html>
